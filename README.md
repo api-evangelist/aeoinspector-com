@@ -66,7 +66,7 @@
 
 AEO Inspector, operated by Orion CMD LLC in Omaha, Nebraska, provides a free AI-driven AEO grading service that evaluates how well AI crawlers and agents can read, understand, and cite a website. The platform offers automated checks of robots.txt, metadata, structured data, and content without JavaScript, delivering a score out of 100 and actionable fixes. Paid reports give deeper insights across multiple AI engines. The service is accessible without signup and includes an API and MCP server for integration.
 
-**Areas:** AI crawler optimization · Answer engine optimization · SEO · Agent‑ready checks · Answer Engine Optimization · Structured Data · Agent‑Ready Checks
+**Areas:** AI crawler optimization · Answer Engine Optimization · SEO · Agent‑Ready Checks · Structured Data
 
 ## AEO Inspector on APIs.io
 
@@ -91,19 +91,19 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aeoinspector Com Domain Security](https://apis.io/security/aeoinspector-com/aeoinspector-com-domain-security/)
+- [AEO Inspector Domain Security](https://apis.io/security/aeoinspector-com/aeoinspector-com-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aeoinspector Com Plans Pricing](https://apis.io/plans/aeoinspector-com/aeoinspector-com-plans-pricing/)
+- [AEO Inspector Plans Pricing](https://apis.io/plans/aeoinspector-com/aeoinspector-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aeoinspector Com Rate Limits](https://apis.io/rate-limits/aeoinspector-com/aeoinspector-com-rate-limits/)
+- [AEO Inspector Rate Limits](https://apis.io/rate-limits/aeoinspector-com/aeoinspector-com-rate-limits/)
 
 ## Where to find this API
 
@@ -117,25 +117,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.4** — developing · rubric 0.25.0 · scored 2026-11-01
+**Kin Score 32.8** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 73.2 |
 | Contract quality | 44.1 |
-| Contract governance | 65.5 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 60.0 |
+| Access clarity | 59.6 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 25.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
@@ -143,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -153,8 +153,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeoinspector-com/](https://apis.io/providers/aeoinspector-com/).
 
